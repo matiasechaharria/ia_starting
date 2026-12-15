@@ -12,7 +12,7 @@ import asyncio
 import random
 import time
 
-MAX_TASK = 3  # máximo de tareas concurrentes
+MAX_TASK = 2  # máximo de tareas concurrentes
 MAX_TIMEOUT = 2  # máximo de segundos que esperamos por cada tarea
 
 
